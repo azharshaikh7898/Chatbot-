@@ -1,0 +1,15 @@
+.subject-selector {
+  margin: 10px 0;
+}
+
+.subject-selector label {
+  margin-right: 10px;
+}
+
+.subject-selector select {
+  padding: 8px 12px;
+  border-radius: 4px;
+  border: 1px solid #ddd;
+  background-color: white;
+  font-size: 16px;
+}
